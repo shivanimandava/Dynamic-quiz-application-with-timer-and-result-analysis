@@ -17,7 +17,7 @@ Answer selection for each question
 Quiz submission
 Result verification
 
-How to Run
+How to Run:
 Open the project in Eclipse or IntelliJ
 Configure ChromeDriver
 Run the Selenium test file
